@@ -1,0 +1,159 @@
+/*------Estrutura do site----*/
+
+*{
+	margin: 0;
+	padding: 0;
+}
+
+body{
+	background-color: #f4f2ec;
+	background-image: url('img/fundo.png');
+	background-repeat: repeat-x;
+	font-family: Lucida Grande, Arial;
+	font-size: 12px;
+}
+
+#container{
+	width: 1080px;
+	margin: 0 auto;
+}
+
+a{
+	color: #af670a;
+	text-decoration: none;
+}
+
+a:hover{
+	color: #227115;
+}
+
+/*------Logo----*/
+#logo a{
+	width: 248px;
+	text-indent: -9999px;
+	background: url(img/logo.png) no-repeat;
+	display: block;
+}
+
+/*----Barra de navegação-----*/
+header{
+	padding: 15px;
+	display: flex;
+	justify-content: space-around;
+}
+
+nav a:link{
+	margin-right: 25px;
+	padding-bottom: 3px;
+	text-transform: uppercase;
+}
+
+nav a:hover{
+	border-bottom: 1px solid #535858;
+}
+
+/*-----Principal------*/
+#principal{
+	display: flex;
+	justify-content: space-around;
+}
+main{
+	width: 710px;
+}
+
+aside{
+	background-color: #ebe7dd;
+	width: 350px;
+	padding-bottom: 30px;
+}
+
+section#agendamento{
+	background-color: #cdc8b1;
+	padding: 10px 27px 27px 27px;
+	margin-top: 10px;
+}
+
+section#galeria{
+	padding: 0 27px;
+}
+
+section#galeria a{
+	display: block;
+	background: url(img/fundo-foto.png) no-repeat;
+	float: left;
+	padding: 17px 15px;
+	margin: 10px 0 0 20px;
+}
+
+section#galeria img{
+	margin-left: 2px;
+	margin-top: 2px;
+}
+
+article#video, article#mapa, article#expo, article#historia{
+	float: left;
+	width: 310px;
+}
+
+article#video{
+	margin-left: 25px;
+}
+article#mapa{
+	margin-left: 37px;
+}
+article#expo{
+	margin: 15px 0 0 25px;
+}
+article#historia{
+	margin: 15px 0 0 37px;
+}
+
+h3{
+	color: #227115;
+	font-size: 1em;
+	margin-bottom: 15px;
+	text-transform: uppercase;
+}
+
+h4{
+	color: #86521a;
+	text-transform: uppercase;
+	padding-bottom: 3px;
+}
+
+/*------Rodapé------*/
+footer{
+	padding: 20px 0 30px 0;
+	text-align: center;
+	margin-top: 20px;
+}
+
+footer > p a{
+	padding: 2px 10px;
+}
+
+/*-----Formulários-----*/
+input{
+	height: 20px;
+	width: 80px;
+	border: none;
+	font-size: 1em;
+	background-color: #fff;
+}
+
+input.botao{
+	background: #9b9271;
+	color: white;
+	height: 40px;
+	width: 100%;
+	font-size: 1.2em;
+}
+
+fieldset{
+	border: none;
+}
+
+legend{
+	display: none;
+}
+
